@@ -1,0 +1,23 @@
+# External dependency (cloned repo + venv) - regenerate via `pip install -e .`
+# on whatever machine runs this next (e.g. Case HPC). Not ours to track, same
+# treatment as ../renv/library for R.
+external/
+
+# Large regenerable exported data (h5ad, mtx, raw counts/embeddings). Same
+# convention as the parent repo's data/.gitignore: if a script can regenerate
+# it, it doesn't get tracked. Rebuild via scripts/export*.R + build_h5ad.py.
+data/full_export/
+data/smoke_subset/
+data/*.h5ad
+
+# Bulky per-run artifacts: raw embeddings/predictions (regenerate via
+# scripts/run_predict.sh), Lightning logs, cached tokenizer files, run logs.
+# Small results tables (*_metrics.csv) and plots (*.png) ARE tracked below -
+# those are the actual deliverables worth keeping in git history.
+output/*/embeddings.csv
+output/*/predictions.csv
+output/*/logits.csv
+output/*/probabilities.csv
+output/*/lightning_logs/
+output/*/tokenizers/
+output/*.log

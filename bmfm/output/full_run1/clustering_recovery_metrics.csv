@@ -1,0 +1,7 @@
+"label","k","embedding","ARI","NMI"
+"new_ENStype",2,"harmony (current pipeline)",0.0141824038005812,0.0100615173088655
+"new_ENStype",2,"BMFM-RNA (zero-shot)",0.527497522768434,0.523276456101782
+"new_celltype",18,"harmony (current pipeline)",0.65126754781976,0.795832101826365
+"new_celltype",18,"BMFM-RNA (zero-shot)",0.158134496525541,0.336276666436305
+"fine_subtype",22,"harmony (current pipeline)",0.655692847462043,0.793716328625877
+"fine_subtype",22,"BMFM-RNA (zero-shot)",0.136848367236376,0.349074706264737

@@ -1,0 +1,25 @@
+"our_predicted_subtype","johnson_annotation_lvl2","Freq"
+"Glia1_Gfap","0: ENS-neurons",25
+"Glia2_Plp1","0: ENS-neurons",6
+"Glia4","0: ENS-neurons",117
+"Glia7_Stromal","0: ENS-neurons",0
+"Neuron4","0: ENS-neurons",3
+"Neuron6","0: ENS-neurons",14
+"Glia1_Gfap","1: ENS-glia",94
+"Glia2_Plp1","1: ENS-glia",37
+"Glia4","1: ENS-glia",2
+"Glia7_Stromal","1: ENS-glia",0
+"Neuron4","1: ENS-glia",0
+"Neuron6","1: ENS-glia",0
+"Glia1_Gfap","2: ENS-ICC",0
+"Glia2_Plp1","2: ENS-ICC",83
+"Glia4","2: ENS-ICC",0
+"Glia7_Stromal","2: ENS-ICC",10
+"Neuron4","2: ENS-ICC",0
+"Neuron6","2: ENS-ICC",0
+"Glia1_Gfap","3: ENS-ICC-low",0
+"Glia2_Plp1","3: ENS-ICC-low",63
+"Glia4","3: ENS-ICC-low",0
+"Glia7_Stromal","3: ENS-ICC-low",1
+"Neuron4","3: ENS-ICC-low",0
+"Neuron6","3: ENS-ICC-low",0

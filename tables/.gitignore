@@ -1,3 +1,4 @@
-## Ignore all tables in this folder
-*
+## Track tables (small CSVs, useful to have visible on GitHub without
+## anyone needing to rerun scripts locally)
 !.gitignore
+!README.md
